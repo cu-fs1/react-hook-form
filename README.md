@@ -23,7 +23,7 @@ In modern web development, managing forms can be a nightmare. React Hook Form an
 To get started, you'll need the following packages:
 
 ```bash
-npm install react-hook-form zod @hookform/resolvers
+pnpm i react-hook-form zod @hookform/resolvers
 ```
 
 - `react-hook-form`: Core library.
